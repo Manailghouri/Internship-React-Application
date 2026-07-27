@@ -252,37 +252,6 @@ After reviewing the AI-generated code, several manual improvements were made:
 
 ---
 
-# 📸 Screenshots
-
-## Home Page
-
-*(Add screenshot)*
-
----
-
-## Search Results
-
-*(Add screenshot)*
-
----
-
-## Favourites
-
-*(Add screenshot)*
-
----
-
-## Login
-
-*(Add screenshot)*
-
----
-
-## Register
-
-*(Add screenshot)*
-
----
 
 # 📌 Future Improvements
 
