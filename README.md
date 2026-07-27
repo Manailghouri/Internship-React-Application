@@ -22,6 +22,10 @@ This project was developed as part of the **FlyRank Frontend AI Engineering Inte
 🔗 **Repository:** https://github.com/Manailghouri/internship-react-application
 
 ---
+## 🚀 Live Demo
+
+🔗 **Live Application:** *[(Add your Vercel/Netlify link here after deployment)](https://internship-react-application.vercel.app/)*
+---
 
 # ✨ Features
 
