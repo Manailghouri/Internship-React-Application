@@ -24,9 +24,9 @@ This project was developed as part of the **FlyRank Frontend AI Engineering Inte
 ---
 ## 🚀 Live Demo
 
-🔗 **Live Application:** *[(Add your Vercel/Netlify link here after deployment)](https://internship-react-application.vercel.app/)*
----
+🔗 **Live Application:** [View Live Demo](https://internship-react-application.vercel.app/)
 
+---
 # ✨ Features
 
 - 🔍 Search movies using the OMDb API
